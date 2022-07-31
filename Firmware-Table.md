@@ -15,3 +15,4 @@
 | [X21G_1.12.8_usr_UN2020C_20220309_1.8.11_update.bin](https://web.archive.org/web/20220415125622id_/http://cn.tr069.cwmpd.com:8666//upload/firmware/202203231343200063/X21G_1.12.8_usr_UN2020C_20220309_1.8.11_update.bin) | 1.12.8_usr | V1.8.11_R1 | `17364b5de5c18a4e18cb25281ad9d312` | `d06f5e6477486133388e07964b889eb3` | `e5f1f1c4aa78d3cb85631adf4f1855d2` |  |
 | X21G_1.12.11.1_usr_UN2020C_20220330_normal_update.swu | 1.12.11.1_usr |  |  |  |  |  |
 | [X21G_1.13.0_IDU_1.10.0._usr_update.bin](https://web.archive.org/web/20220513182126id_/http://cn.tr069.cwmpd.com:8666//upload/firmware/202204141429330541/X21G_1.13.0_IDU_1.10.0._usr_update.bin) | 1.13.0_usr | V1.10.0_R1 | `19ad39e4fa523482126a0c8760c9f457` | `664e8e036b389f26c86e23f5b9f3156c` | `7e6df3acf32a961c4b1c30b11d642017` |  |
+| X21G_1.13.5_usr_UN2020C_20220523_normal_update.swu | 1.13.5_usr |  |  |  |  |  |
